@@ -1,0 +1,14 @@
+config:
+  target: 'http://localhost:3000/formations'
+  phases:
+    - duration: 60
+      arrivalRate: 10
+scenarios:
+  - flow:
+    - get:
+        url: "/formations"
+    - post:
+          url: "/AjouterFormation"
+          json:
+            titre: "Test Formation"
+            description: "Test Description"

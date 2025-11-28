@@ -1,0 +1,31 @@
+# === env secrets ===
+.env
+
+# === dependencies ===
+node_modules/
+
+# === auto-generated / runtime folders ===
+bin/
+
+# === logs ===
+*.log
+logs/
+
+# === OS junk (since you're on Windows + OneDrive) ===
+Thumbs.db
+desktop.ini
+
+# === IDE clutter ===
+.vscode/
+.idea/
+
+# === test / temp ===
+tmp/
+temp/
+
+# === big OCR models (you probably don't want these in git) ===
+eng.traineddata
+fra.traineddata
+
+# === lockfile (optional: remove if you WANT it tracked) ===
+# package-lock.json
